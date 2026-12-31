@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitLab Viewed Files",
+  "version": "0.1.0",
+  "description": "Shows a tick next to viewed files in the GitLab merge request file tree.",
+  "content_scripts": [
+    {
+      "matches": ["https://gitlab.com/*/-/merge_requests/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

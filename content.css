@@ -1,0 +1,19 @@
+/* The tick is a pseudo-element so no nodes are added to the DOM that GitLab's Vue app manages. */
+.mr-tree-list [data-glvf-viewed]::after {
+  content: '✓';
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0 8px 0 4px;
+  border-radius: 50%;
+  background: #108548;
+  color: #fff;
+  font: bold 11px/16px sans-serif;
+  text-align: center;
+}
+
+/* Translucent so it works in both light and dark mode. */
+.mr-tree-list [data-glvf-viewed] {
+  background: rgba(16, 133, 72, 0.2);
+  box-shadow: inset 4px 0 0 #108548;
+}
